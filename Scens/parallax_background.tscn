@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://bvwbemasw74id"]
+
+[ext_resource type="Texture2D" uid="uid://d0n5s64yxvrfa" path="res://new folder/winter 3/1.png" id="1_6h8ff"]
+[ext_resource type="Texture2D" uid="uid://c1ggt3ptbrm22" path="res://new folder/winter 3/2.png" id="2_2pwms"]
+[ext_resource type="Texture2D" uid="uid://vomm060cxvh" path="res://new folder/winter 3/3.png" id="3_xoild"]
+
+[node name="ParallaxBackground" type="ParallaxBackground" unique_id=1889933357]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="." unique_id=1880975973]
+
+[node name="1" type="Sprite2D" parent="ParallaxLayer" unique_id=1448981582]
+position = Vector2(576, 322)
+scale = Vector2(2.001543, 2.001543)
+texture = ExtResource("1_6h8ff")
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="." unique_id=506893692]
+
+[node name="2" type="Sprite2D" parent="ParallaxLayer2" unique_id=237143158]
+position = Vector2(576, 323)
+scale = Vector2(2, 1.9938272)
+texture = ExtResource("2_2pwms")
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="." unique_id=507928795]
+
+[node name="3" type="Sprite2D" parent="ParallaxLayer3" unique_id=935361465]
+position = Vector2(576, 323)
+scale = Vector2(1.9999999, 1.9938272)
+texture = ExtResource("3_xoild")
